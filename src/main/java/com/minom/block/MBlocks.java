@@ -17,17 +17,10 @@ public class MBlocks {
     );
 
     public static void registerModBlocks() {
-        Registry.register(
-                Registry.BLOCK,
-                new Identifier(Minom.MOD_ID, "wet_sand"),
-                WET_SAND
-        );
 
-        Registry.register(
-                Registry.ITEM,
-                new Identifier(Minom.MOD_ID, "wet_sand"),
-                new BlockItem(WET_SAND, new Item.Settings())
-        );
+        Registry.register(Registry.BLOCK, new Identifier(Minom.MOD_ID, "wet_sand"), WET_SAND);
+
+        Registry.register(Registry.ITEM, new Identifier(Minom.MOD_ID, "wet_sand"), new BlockItem(WET_SAND, new Item.Settings()));
 
         System.out.println("Registered Wet Sand!");
     }
