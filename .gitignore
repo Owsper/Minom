@@ -1,46 +1,131 @@
-# gradle
+# ---------------------------------------------------------------
+# Gradle
+# ---------------------------------------------------------------
 .gradle/
+**/.gradle/
 build/
+**/build/
 out/
 classes/
 reports/
 spotbugs/
+!gradle/wrapper/gradle-wrapper.jar
 
-# loom
+# ---------------------------------------------------------------
+# Fabric Loom / Minecraft dev environment
+# ---------------------------------------------------------------
 .loom-cache/
-
-# fabric dev env
+**/.loom-cache/
+remappedSrc/
+.fabric/
 run/
 run-client/
 run-server/
+run-*/
+logs/
+crash-reports/
+debug/
 __autocomplete
+.replay/
+*.replay
+session.lock
+eula.txt
+server.properties
+options.txt
+
+# Older multi-project Fabric template layout
 fabric/.gradle/
 fabric/.minecraft/
 fabric/build/
 fabric/run/
-.replay/
 
-# eclipse
-*.launch
-.settings/
-.classpath
-.project
+# ---------------------------------------------------------------
+# Compiled / generated Java
+# ---------------------------------------------------------------
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+!gradle-wrapper.jar
 
-# idea
+# ---------------------------------------------------------------
+# IntelliJ IDEA
+# ---------------------------------------------------------------
 .idea/
 *.iml
 *.ipr
 *.iws
+*.hprof
 
-# vscode
-.vscode/
+# ---------------------------------------------------------------
+# Eclipse / LSP
+# ---------------------------------------------------------------
+*.launch
+.settings/
+.classpath
+.project
+.metadata/
 bin/
+.factorypath
 
-# macos
+# ---------------------------------------------------------------
+# VS Code
+# ---------------------------------------------------------------
+.vscode/
+
+# ---------------------------------------------------------------
+# NetBeans
+# ---------------------------------------------------------------
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ---------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------
+# macOS
 *.DS_Store
+.AppleDouble
+.LSOverride
+._*
 
-# java
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ---------------------------------------------------------------
+# Logs and crash dumps
+# ---------------------------------------------------------------
+*.log
 hs_err_*.log
 replay_*.log
 *.hprof
 *.jfr
+*.dmp
+*.pdb
+
+# ---------------------------------------------------------------
+# Secrets / local config
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------------------------------------------------------------
+# Local tooling
+# ---------------------------------------------------------------
+
+tmp/
+temp/
+.cache/
